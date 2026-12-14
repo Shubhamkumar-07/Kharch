@@ -19,11 +19,11 @@ Run `npm run lint`, `npm run typecheck`, and `npm run build` before deployment. 
 
 [Firebase web setup](https://firebase.google.com/docs/web/setup) · [Firebase email action handlers](https://firebase.google.com/docs/auth/custom-email-handler) · [Cloud Firestore setup](https://firebase.google.com/docs/firestore/quickstart)
 
-### Deploy to Netlify
+### Deploy to Vercel
 
-Import the repository as a Next.js project. Netlify uses its OpenNext adapter and reads the build command and Node version from `netlify.toml`. Set the public Firebase web variables and your canonical HTTPS `NEXT_PUBLIC_SITE_URL` for the build. Set the complete service account JSON in the private server variable `FIREBASE_SERVICE_ACCOUNT_JSON`. Add the deployed hostname to Firebase’s authorized domains and update the email action URL if you use Kharch’s handler.
+Import the GitHub repository as a Next.js project. Set the four public Firebase web variables and the canonical HTTPS `NEXT_PUBLIC_SITE_URL` for Production. Store the service account JSON in `FIREBASE_SERVICE_ACCOUNT_JSON` as a sensitive Production variable. Add the production hostname to Firebase's authorized domains before testing Google sign-in.
 
-[Netlify Next.js deployment](https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/)
+[Deploying a project on Vercel](https://vercel.com/docs/projects/deploy-from-cli) · [Vercel environment variables](https://vercel.com/docs/environment-variables)
 
 ## Phone setup
 
@@ -62,5 +62,5 @@ lib/                Validation, server actions, Firebase Auth, and Firestore
 public/             Manifest, service worker, app icons, and offline page
 firestore.rules     Browser access rules
 middleware.ts       Private-page cache headers
-netlify.toml        Netlify build configuration
+netlify.toml        Optional Netlify build configuration
 ```

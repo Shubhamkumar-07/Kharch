@@ -40,6 +40,9 @@
   "overrides": {
     "next": {
       "postcss": "$postcss"
+    },
+    "jwks-rsa": {
+      "jose": "5.10.0"
     }
   }
 }

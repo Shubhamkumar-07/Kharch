@@ -4,6 +4,7 @@ out/
 .env*
 !.env.example
 .netlify/
+.vercel/
 *.tsbuildinfo
 .DS_Store
 firebase-service-account.json
